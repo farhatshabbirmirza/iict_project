@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Night Guide | Cinera</title>
+  <meta name="description" content="The Cinera movie night guide: catalogue table, FAQ, tips and credits.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER (same on every page) ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+  <img src="images/logo.png" alt="Cinera home" width="176" height="70">
+</a>
+
+      <!-- Menu button (only visible on small screens) -->
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+
+      <!-- Navigation links. "active" marks the page we are on -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html">Explore</a></li>
+          <li><a href="interactive.html">Recommend</a></li>
+          <li><a href="topic-specific.html" class="active">Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Search box: type a movie name to jump to its details page -->
+      <form class="header-search" id="header-search-form" role="search">
+        <label for="header-search-input" class="visually-hidden">Search movies by name</label>
+        <input type="search" id="header-search-input" placeholder="Search movies..." autocomplete="off" aria-controls="header-search-results">
+        <ul class="header-search-results" id="header-search-results" hidden></ul>
+      </form>
+
+
+    </div>
+  </header>
+
+
+	<main>
+  		<section class="page-banner">
+			<h1>Movie Night Guide</h1>
+			<nav class="breadcrumb" aria-label="Breadcrumb">
+				<a href="index.html">Home</a>
+				<span>/</span>
+				<span aria-current="page">Guide</span>
+			</nav>
+		</section>
+		<section class="intro-split">
+    			<figure class="intro-image">
+      				<img src="images/movie-night.jpg"
+           			alt="Rows of empty red cinema seats on both sides of a staircase aisle lit by small floor lights">
+      				<figcaption>Photo by <a href="https://unsplash.com/@felixmooneeram" target="_blank" rel="noopener">Felix Mooneeram</a> on <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></figcaption>
+    			</figure>
+
+    			<div class="intro-text">
+      				<p class="section-label">About this guide</p>
+      				<h2>Your guide to a perfect movie night</h2>
+      				<p>Choosing a film can take longer than watching it. This guide gathers the basics in one place: how Cinera works, answers to common questions, and simple tips to make your movie night feel special.</p>
+      				<p>Browse the catalogue, pick a genre, and let Cinera suggest a movie with a song to match the mood.</p>
+      				<a href="interactive.html" class="cta-btn">Get Recommendations</a>
+    			</div>
+  		</section>
+		<section class="highlights">
+    			<p class="section-label">The catalogue</p>
+    			<h2>Cinera in numbers</h2>
+    			<div class="highlight-grid">
+      				<div class="highlight">
+        				<span class="highlight-number">4</span>
+        				<span class="highlight-label">Genres</span>
+      				</div>
+      				<div class="highlight">
+        				<span class="highlight-number">12</span>
+        				<span class="highlight-label">Movies</span>
+      				</div>
+      				<div class="highlight">
+        				<span class="highlight-number">3</span>
+        				<span class="highlight-label">Top picks per genre</span>
+      				</div>
+      				<div class="highlight">
+        				<span class="highlight-number">12</span>
+        				<span class="highlight-label">Song suggestions</span>
+      				</div>
+    			</div>
+  		</section>
+		<section class="catalogue" id="catalogue">
+    			<p class="section-label">Quick reference</p>
+    			<h2>All 12 movies at a glance</h2>
+    			<div class="table-wrap">
+          <table class="catalogue-table">
+            <caption>Movies in the Cinera catalogue with their songs</caption>
+            <thead>
+              <tr>
+                <th scope="col">Movie</th>
+                <th scope="col">Genre</th>
+                <th scope="col">Year</th>
+                <th scope="col">Runtime</th>
+                <th scope="col">Rating</th>
+                <th scope="col">Director</th>
+                <th scope="col">Recommended songs</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row"><a href="details.html?movie=godfather">The Godfather</a></th>
+              <td>Crime / Thriller</td>
+              <td>1972</td>
+              <td>2h 55m</td>
+              <td>9.2</td>
+              <td>Francis Ford Coppola</td>
+              <td>Speak Softly Love (Andy Williams); The Godfather Waltz (Nino Rota)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=goodfellas">Goodfellas</a></th>
+              <td>Crime / Drama</td>
+              <td>1990</td>
+              <td>2h 26m</td>
+              <td>8.7</td>
+              <td>Martin Scorsese</td>
+              <td>Rags to Riches (Tony Bennett); Layla (Derek and the Dominos)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=shutterisland">Shutter Island</a></th>
+              <td>Mystery / Thriller</td>
+              <td>2010</td>
+              <td>2h 18m</td>
+              <td>8.2</td>
+              <td>Martin Scorsese</td>
+              <td>On the Nature of Daylight (Max Richter); Fog Tropes (Ingram Marshall)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=rushhour">Rush Hour</a></th>
+              <td>Comedy</td>
+              <td>1998</td>
+              <td>1h 38m</td>
+              <td>7.0</td>
+              <td>Brett Ratner</td>
+              <td>War (Edwin Starr); Don&#x27;t Stop &#x27;Til You Get Enough (Michael Jackson)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=homealone">Home Alone</a></th>
+              <td>Comedy</td>
+              <td>1990</td>
+              <td>1h 43m</td>
+              <td>7.7</td>
+              <td>Chris Columbus</td>
+              <td>Somewhere in My Memory (John Williams); Christmas (Baby Please Come Home) (Darlene Love)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=hangover">The Hangover</a></th>
+              <td>Comedy</td>
+              <td>2009</td>
+              <td>1h 40m</td>
+              <td>7.7</td>
+              <td>Todd Phillips</td>
+              <td>Can&#x27;t Tell Me Nothing (Kanye West); Who Let the Dogs Out (Baha Men)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=lalaland">La La Land</a></th>
+              <td>Romance / Musical</td>
+              <td>2016</td>
+              <td>2h 8m</td>
+              <td>8.0</td>
+              <td>Damien Chazelle</td>
+              <td>City of Stars (Ryan Gosling and Emma Stone); Another Day of Sun (La La Land Cast)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=titanic">Titanic</a></th>
+              <td>Romance / Drama</td>
+              <td>1997</td>
+              <td>3h 14m</td>
+              <td>7.9</td>
+              <td>James Cameron</td>
+              <td>My Heart Will Go On (Celine Dion); Never an Absolution (James Horner)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=prideandprejudice">Pride and Prejudice</a></th>
+              <td>Romance / Drama</td>
+              <td>2005</td>
+              <td>2h 9m</td>
+              <td>7.8</td>
+              <td>Joe Wright</td>
+              <td>Dawn (Dario Marianelli); Liz on Top of the World (Dario Marianelli)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=topgun">Top Gun: Maverick</a></th>
+              <td>Action / Drama</td>
+              <td>2022</td>
+              <td>2h 10m</td>
+              <td>8.2</td>
+              <td>Joseph Kosinski</td>
+              <td>Hold My Hand (Lady Gaga); Danger Zone (Kenny Loggins)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=f1">F1</a></th>
+              <td>Action / Sport</td>
+              <td>2025</td>
+              <td>2h 36m</td>
+              <td>7.7</td>
+              <td>Joseph Kosinski</td>
+              <td>Don&#x27;t Stop Me Now (Queen); Highway to Hell (AC/DC)</td>
+            </tr>
+            <tr>
+              <th scope="row"><a href="details.html?movie=oppenheimer">Oppenheimer</a></th>
+              <td>Action / Drama</td>
+              <td>2023</td>
+              <td>3h</td>
+              <td>8.3</td>
+              <td>Christopher Nolan</td>
+              <td>Can You Hear the Music (Ludwig Goransson); Fission (Ludwig Goransson)</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+  		</section>
+		<section class="faq">
+    			<p class="section-label">Need help?</p>
+    			<h2>Frequently asked questions</h2>
+			<details>
+      				<summary>How does Cinera choose my movies?</summary>
+      <p>Go to the Recommend page and click one of the four genre cards. It flips over to show the top three movies for that genre, each with songs that go well with it. To find a movie by name, type it in the search box at the top of any page.</p>
+    			</details>
+    			<details>
+      				<summary>Which genres can I choose from?</summary>
+      				<p>There are four: Crime / Thriller / Horror, Action, Comedy and Romance. Each one has three movies in our catalogue.</p>
+    			</details>
+    			<details>
+      				<summary>Can I watch the movies on Cinera?</summary>
+      				<p>No. Cinera is a guide only. It helps you decide what to watch and what to listen to, but it does not stream movies or music.</p>
+    			</details>
+    			<details>
+      				<summary>Does the contact form really send my message?</summary>
+      				<p>No. Cinera is a student project, so the form only checks your answers and shows a confirmation. Nothing is actually sent.</p>
+    			</details>
+    			<details>
+      				<summary>Where do the images come from?</summary>
+      				<p>The images on this website are sourced from Pinterest, except the cinema seats photo at the top of this page, which is by Felix Mooneeram on Unsplash.</p>
+    			</details>
+  		</section>
+		<section class="tips">
+    			<p class="section-label">Make it special</p>
+    			<h2>Movie night tips</h2>
+    			<div class="tips-grid">
+      				<div class="tip-card">
+        				<span class="tip-label">Tip 1</span>
+        				<h3>Choose together</h3>
+        				<p>Let everyone pick a genre, then use the top three picks to settle it fast.</p>
+      				</div>
+      				<div class="tip-card">
+        				<span class="tip-label">Tip 2</span>
+        				<h3>Dim the lights</h3>
+        				<p>Lower the brightness and close the curtains for a real cinema feel.</p>
+      				</div>
+      				<div class="tip-card">
+        				<span class="tip-label">Tip 3</span>
+        				<h3>Silence phones</h3>
+        				<p>Switch notifications off so nothing interrupts the best scenes.</p>
+      				</div>
+      				<div class="tip-card">
+        				<span class="tip-label">Tip 4</span>
+        				<h3>Prepare snacks first</h3>
+        				<p>Set everything out before the film starts so nobody has to pause it.</p>
+      				</div>
+      				<div class="tip-card">
+        				<span class="tip-label">Tip 5</span>
+        				<h3>Add a song</h3>
+        				<p>Play the suggested song while you settle in, to set the mood.</p>
+      				</div>
+		 		<div class="tip-card">
+        				<span class="tip-label">Tip 6</span>
+        				<h3>Plan a break</h3>
+        				<p>For long films, agree on one pause in the middle to stretch and refill.</p>
+      				</div>
+    			</div>
+  		</section>
+		<section class="credits" id="credits">
+    			<p class="section-label">Transparency</p>
+    			<h2>Credits and disclosure</h2>
+    			<div class="credits-grid">
+      				<div class="credit-card">
+        			<h3>Image credits</h3>
+        			<ul>
+          				<li>Film posters, filmmaker portraits, song cover images and genre collages are sourced from Pinterest. They belong to their original owners (studios, artists and photographers).</li>
+          				<li>The cinema seats photo on this page is by Felix Mooneeram on Unsplash.</li>
+          				<li>The Cinera logo was created by our team.</li>
+        			</ul>
+      			</div>
+      			<div class="credit-card">
+        			<h3>AI disclosure</h3>
+        			<p>This website is a student project. Our instructor allowed AI assistance for all parts of the project. We used ChatGPT and Claude to explain concepts, suggest and generate code (including the search feature, related-movie links and other improvements), and improve the page text. We tested and reviewed the code and can explain it. AI-generated information was checked against reliable sources. Full details are in our project report.</p>
+      			</div>
+    		</div>
+  </section>
+	</main>
+
+
+  <!-- ================= FOOTER (same on every page) ================= -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-columns">
+
+        <!-- Column 1: about -->
+        <div>
+          <a href="index.html" class="logo">
+  <img src="images/logo.png" alt="Cinera home" width="176" height="70">
+</a>
+          <p class="footer-about">
+            Every great film has a song, and Cinera brings the two together. Choose your genre, find your watch and press play on the soundtrack.
+          </p>
+        </div>
+
+        <!-- Column 2: links -->
+        <div>
+          <h3>Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="interactive.html">Recommend</a></li>
+            <li><a href="topic-specific.html">Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: contact -->
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="contact.html">Send feedback</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Cinera. Movie titles belong to their owners.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

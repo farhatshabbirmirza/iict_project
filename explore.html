@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Cinema | Cinera</title>
+  <meta name="description" content="Meet eight influential filmmakers and discover the film each is best known for.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER (same on every page) ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+  <img src="images/logo.png" alt="Cinera home" width="176" height="70">
+</a>
+
+      <!-- Menu button (only visible on small screens) -->
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">Menu</button>
+
+      <!-- Navigation links. "active" marks the page we are on -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html" class="active">Explore</a></li>
+          <li><a href="interactive.html">Recommend</a></li>
+          <li><a href="topic-specific.html">Guide</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Search box: type a movie name to jump to its details page -->
+      <form class="header-search" id="header-search-form" role="search">
+        <label for="header-search-input" class="visually-hidden">Search movies by name</label>
+        <input type="search" id="header-search-input" placeholder="Search movies..." autocomplete="off" aria-controls="header-search-results">
+        <ul class="header-search-results" id="header-search-results" hidden></ul>
+      </form>
+
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO: heading + the curved, auto-scrolling poster reel -->
+    <section class="explore-hero">
+      <h1>A century of film, in motion</h1>
+      <p>These are some of the most inspiring and influential figures in cinema, from Hitchcock's suspense to Spielberg's blockbusters and Nolan's time-bending epics. Hover a face to pause the reel, then click it to reveal the film they are best known for.</p>
+    </section>
+
+    <!-- JavaScript fills this stage with poster cards -->
+    <div id="stage" class="stage" aria-label="Scrolling portraits of filmmakers"></div>
+
+    <div class="arrows">
+      <button type="button" id="prevBtn" class="arrow-btn" aria-label="Move reel back">&#10094;</button>
+      <button type="button" id="nextBtn" class="arrow-btn" aria-label="Move reel forward">&#10095;</button>
+    </div>
+
+    <p class="credit">Images: sourced from Pinterest.</p>
+
+  </main>
+
+
+  <!-- ================= FOOTER (same on every page) ================= -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-columns">
+
+        <!-- Column 1: about -->
+        <div>
+          <a href="index.html" class="logo">
+  <img src="images/logo.png" alt="Cinera home" width="176" height="70">
+</a>
+          <p class="footer-about">
+            Every great film has a song, and Cinera brings the two together. Choose your genre, find your watch and press play on the soundtrack.
+          </p>
+        </div>
+
+        <!-- Column 2: links -->
+        <div>
+          <h3>Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="interactive.html">Recommend</a></li>
+            <li><a href="topic-specific.html">Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: contact -->
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="contact.html">Send feedback</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="copyright">
+        &copy; 2026 Cinera. Movie titles belong to their owners.
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
